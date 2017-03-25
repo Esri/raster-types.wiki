@@ -4,9 +4,9 @@ The ArcGIS framework identifies raster types by using the well-known Factory pat
 
 The components of a Python Raster Type are:
 
-- [RasterTypeFactory API](../wiki/Factory-API)
-- [Builder API](../wiki/Builder-API) 
-- [Crawler API](../wiki/Crawler-API) (_optional_)
+- [RasterTypeFactory API](../RasterTypeFactory-API)
+- [Builder API](../Builder-API) 
+- [Crawler API](../Crawler-API) (_optional_)
 
 The basic architecture of implementing a raster type in python is straightforward:
 
