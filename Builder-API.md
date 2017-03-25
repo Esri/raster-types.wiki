@@ -25,7 +25,7 @@ This method, if defined, is used to indicate whether the builder class recognize
 #### Returns 
 A boolean value indicating whether the builder identifies the dataset pointed to by `datasetPath` or not.
 
-###`build(self, itemURI)`
+### `build(self, itemURI)`
 This method is used to construct builder item(s) which consists of the dataset, metadata, footprint etc.
 
 #### Arguments
