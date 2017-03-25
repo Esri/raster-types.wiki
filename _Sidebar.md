@@ -5,7 +5,7 @@
      * [[getRasterTypesInfo|RasterTypeFactory-API#getrastertypesinfo]]
    * [[Builder API]]
      * [[__init__|Builder-API#__init__self-kwargs]]
-     * [[canOpen|canOpenself-datasetpath]]
+     * [[canOpen|Builder-API#canopenself-datasetpath]]
      * [[build|Builder-API#buildself-itemuri]]
    * [[Crawler API]]
      * [[__init__|Crawler-API#__init__self-kwargs]]
