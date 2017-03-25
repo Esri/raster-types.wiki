@@ -1,2 +1,5 @@
 * [[Introduction]]
 * [[Anatomy of Python Raster Type]]
+   * [[RasterTypeFactory API]]
+   * [[Builder API]]
+   * [[Crawler API]]
