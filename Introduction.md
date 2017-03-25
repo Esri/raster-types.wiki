@@ -10,3 +10,8 @@ ArcGIS comes with dozens of built-in raster types that allows users to work with
 - [Satellite sensor raster types](http://desktop.arcgis.com/en/arcmap/latest/manage-data/raster-and-images/satellite-sensor-raster-types.htm)
 - [Aerial imagery raster types](http://desktop.arcgis.com/en/arcmap/latest/manage-data/raster-and-images/aerial-imagery-raster-types.htm)
 - [Multidimensional raster types](http://desktop.arcgis.com/en/arcmap/latest/manage-data/raster-and-images/multidimensional-raster-types.htm)
+
+# The Python Raster Types
+
+Python raster type framework provides Python developers to implement custom raster types using the Python programming language. Python was chosen as the language for creating custom raster types because of its familiarity to the ArcGIS user community. Implementing custom raster types has its advantages. Even though ArcGIS supports a lot of out-of-the-box raster types, if the raster type you need doesn’t come with ArcGIS, you can develop one using this framework. We hope that, over time, this repository will grow and contain Python raster types for lot of various types of data. 
+
