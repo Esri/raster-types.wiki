@@ -1,6 +1,6 @@
 The builder class is used to build the raster products and the items to be added to a mosaic dataset. 
 
-The name of the builder class must be the same as what is defined in the Raster Type definition for a raster type as returned by the RasterTypeFactory's _`.getRasterTypeInfos`_ method.
+The name of the builder class must be the same as what is defined in the Raster Type definition for a raster type as returned by the `RasterTypeFactory.getRasterTypesInfo` method.
 
 The builder class must contain the following methods: 
 
@@ -52,7 +52,9 @@ The properties of a builder item are described below:
     If it is a single dataset the `raster` dictionary should contain a key called `uri` and its value should be the path to corresponding dataset. 
 
     If it is a FRD, the `raster` dictionary should contain a key called `functionRasterDataset`. 
-`functionRasterDataset` is a dictionary which contains the following members - <br> 1. `rasterFunction` (string) - path to raster function template persisted in xml form <br> 2. `rasterFunctionArguments` (dictionary) - this dictionary contains the names and values of unresolved dataset variables.
+`functionRasterDataset` is a dictionary which contains the following members 
+    - `rasterFunction` (string) - path to raster function template persisted in xml form 
+    - `rasterFunctionArguments` (dictionary) - this dictionary contains the names and values of unresolved dataset variables.
 
 ***
 
@@ -66,7 +68,7 @@ The properties of a builder item are described below:
 
 * #### spatialReference 
     This property is used to define the spatial reference of the dataset. The SRS can be returned in one of the following forms: 
-    - Arcpy.spatialReference object 
+    - arcpy.spatialReference object 
     - EPSG code (of type 'int')
     - PRJ/WKT string
     - Path to a PRJ file 
@@ -77,7 +79,7 @@ The properties of a builder item are described below:
 
     > `arcpy.geometry` or a `list`
 
-    Arcpy.geometry polygon object or a list of [X,Y] coordinates representing the footprint of the dataset. <br> Example of a list of coordinates is [[x1, y1], [x2, y2], [x3, y3], [x4, y4]…]. When the footprint geometry is a coordinate list, the SRS of the geometry is the same as the 'spatialReference' item of the returned dictionary.
+    arcpy.geometry polygon object or a list of [X,Y] coordinates representing the footprint of the dataset. Example of a list of coordinates is [[x1, y1], [x2, y2], [x3, y3], [x4, y4]…]. When the footprint geometry is a coordinate list, the SRS of the geometry is the same as the 'spatialReference' item of the returned dictionary.
     
     If the builder item footprint is not specified, the extent of the `raster` is used as the footprint.
 
@@ -99,7 +101,7 @@ The properties of a builder item are described below:
    
     Each band dictionary can optionally contain a key called `statistics` whose value will be a dictionary containing `minimum`(double), `maximum` (double), `mean`(double), `standardDeviation`(double), `skipFactorX`(double), `skipFactorY`(double). These band statistics will be set on the FRD constructed from the builder item.
    
-    Some of the well known dataset level key properties and band properties are documented [here] (https://github.com/Esri/raster-functions/wiki/KeyMetadata#key-metadata).
+    Some of the well known dataset level key properties and band properties are documented [here](https://github.com/Esri/raster-functions/wiki/KeyMetadata#key-metadata).
 
 * #### noData
 
