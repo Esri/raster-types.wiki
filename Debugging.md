@@ -2,7 +2,7 @@
 
 Python Raster types can be debugged using several methods. Here is one method that works within an IDE.
 
-#### Python Tools for Visual Studio (PTVS)
+### Python Tools for Visual Studio (PTVS)
 
 This method is applicable only if you have Visual Studio installed on your machine. We used Visual Studio 2013 when debugging in the ArcMap environment and Visual Studio 2015 when debugging within the Pro environment. The following instructions may vary slightly depending on which version of Visual Studio you are using.
 
@@ -25,3 +25,11 @@ Steps to debug Python Raster Types:
    * The other option to hit the breakpoint in the `build()` method is to execute Add Rasters to Mosaic Dataset operation. Be careful to select only one dataset to be added so that the breakpoint is hit only once. If crawling a folder, the `build()` method will be called for each and every item that is supported by the raster builder.
 
 7. You should have hit the breakpoint set in step 1. You will now be able to step through your python code.
+
+### Exceptions and Error Reporting
+
+Another (little obscure) way of identifying problems within the python script is by letting the exceptions from python pass through to the ArcGIS Python Raster Type framework. The Python Raster Type framework can extract exception information from the python script. The exception info can be viewed in two ways
+
+- Drag and drop a Raster Product into ArcMap - if there is any exception generated in the Python script, it will appear as an error dialog in ArcMap
+
+- Run [Add Rasters to Mosaic Dataset](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/add-rasters-to-mosaic-dataset.htm) GP tool. Any exception information will be displayed in the Geoprocessing messages window.
