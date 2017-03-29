@@ -29,6 +29,8 @@ A _Raster Type Definition_, returned as a [dictionary](https://docs.python.org/3
     1| File
     2| Folder
     4| String
+    128 | RasterDataset
+
 
     Multiple data source types can be combined using the bitwise OR (|) operator. 
 
