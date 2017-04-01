@@ -28,8 +28,8 @@ Steps to debug Python Raster Types:
 
 ### Exceptions and Error Reporting
 
-Another (little obscure) way of identifying problems within the python script is by letting the exceptions from python pass through to the ArcGIS Python Raster Type framework. The Python Raster Type framework can extract exception information from the python script. The exception info can be viewed in two ways
+Another way of identifying problems within the python script is by letting the exceptions from python pass through to the ArcGIS Python Raster Type framework. The Python Raster Type framework can extract exception information from the python script. The exception info can be viewed in two ways
 
-- Drag and drop a Raster Product into ArcMap - if there is any exception generated in the Python script, it will appear as an error dialog in ArcMap
+- Drag and drop a [Raster Product](http://desktop.arcgis.com/en/arcmap/latest/manage-data/raster-and-images/what-is-a-raster-product.htm) into ArcMap - if there is any exception generated in the Python script, it will appear as an error dialog in ArcMap.
 
 - Run [Add Rasters to Mosaic Dataset](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/add-rasters-to-mosaic-dataset.htm) GP tool. Any exception information will be displayed in the Geoprocessing messages window.
