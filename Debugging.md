@@ -22,7 +22,7 @@ Steps to debug Python Raster Types:
 
 6. At this point, there are 2 ways the breakpoint in `build()` method can be hit. 
    * If the raster type supports Raster Products, browse to a sample dataset that this Raster type supports and click on '+' to view the processing templates of the Raster Product. This will call the `build()` method of the builder class. 
-   * The other option to hit the breakpoint in the `build()` method is to execute Add Rasters to Mosaic Dataset operation. Be careful to select only one dataset to be added so that the breakpoint is hit only once. If crawling a folder, the `build()` method will be called for each and every item that is supported by the raster builder.
+   * The other option to hit the breakpoint in the `build()` method is to execute [Add Rasters to Mosaic Dataset](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/add-rasters-to-mosaic-dataset.htm) operation. Be careful to select only one dataset to be added so that the breakpoint is hit only once. If crawling a folder, the `build()` method will be called for each and every item that is supported by the raster builder.
 
 7. You should have hit the breakpoint set in step 1. You will now be able to step through your python code.
 
