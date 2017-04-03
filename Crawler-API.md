@@ -1,14 +1,6 @@
 The raster type crawler is responsible for crawling a data store and return crawled data source items. A crawler function is to filter items that satisfy a criteria. For example, a simple file crawler can filter items based on the extension of the files in a folder.
 
-A [Raster Type Definition](../Raster-Type-Definition) can, _optionally_, provide a custom crawler implementation that can filter items using its own rules. If there is no crawler class defined, ArcGIS identifies and uses a default builtin crawler, based on the input data store. The builtin crawler types in ArcGIS are:
-
-* [FileCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/index.html#//000n00000047000000)
-* [CsvCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/000n/000n00000664000000.htm)
-* [ArrayCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/index.html#//000n00000008000000)
-* [TableCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/000n/000n00000470000000.htm)
-* [RasterDatasetCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/000n/000n0000043t000000.htm)
-* [QuickBirdFileCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/000n/000n000005ns000000.htm)
-* [IkonosFileCrawler](http://resources.arcgis.com/en/help/arcobjects-cpp/componenthelp/000n/000n000005m5000000.htm)
+A [Raster Type Definition](../Raster-Type-Definition) can, _optionally_, provide a custom crawler implementation that can filter items using its own rules. If there is no crawler class defined, ArcGIS identifies and uses a default builtin crawler, based on the input data store.
 
 It is recommended that you define a crawler class if your input data is laid out in a specific folder structure or if you wish to perform grouping on URIs (for example Multispectral and Panchromatic URIs of same group are combined to give Pan-sharpened item).
 
