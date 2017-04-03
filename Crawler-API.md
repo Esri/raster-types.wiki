@@ -2,7 +2,7 @@ The raster type crawler is responsible for crawling a data store and return craw
 
 A [Raster Type Definition](../Raster-Type-Definition) can, _optionally_, provide a custom crawler implementation that can filter items using its own rules. If there is no crawler class defined, ArcGIS identifies and uses a default builtin crawler, based on the input data store.
 
-It is recommended that you define a crawler class if your input data is laid out in a specific folder structure or if you wish to perform grouping on URIs (for example Multispectral and Panchromatic URIs of same group are combined to give Pan-sharpened item).
+It is recommended that you define a crawler class if your input data is laid out in a specific folder structure or if you wish to perform grouping on URIs (for example Multispectral and Panchromatic URIs of same group are combined to give Pan-sharpened item). A custom crawler implementation can also provide support for other types of input formats (example, a CSV file that contains paths to the items).
 
 The name of the crawler class must be the same as what is defined in the dictionary returned by the [Raster Type Definition](../Raster-Type-Definition).
 
