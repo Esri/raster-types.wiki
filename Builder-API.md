@@ -51,8 +51,8 @@ The properties of a builder item are described below:
 
     If it is a single dataset the `raster` dictionary should contain a key called `uri` and its value should be the path to corresponding dataset. 
 
-    If it is a FRD, the `raster` dictionary should contain a key called `functionRasterDataset`. 
-`functionRasterDataset` is a dictionary which contains the following members 
+    If it is a FRD, the `raster` dictionary should contain a key called `functionDataset`. 
+`functionDataset` is a dictionary which contains the following members 
     - `rasterFunction` (string) - path to raster function template persisted in xml form 
     - `rasterFunctionArguments` (dictionary) - this dictionary contains the names and values of unresolved dataset variables.
 
