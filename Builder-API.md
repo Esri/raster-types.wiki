@@ -64,7 +64,7 @@ The properties of a builder item are described below:
 
     > `dictionary`
 
-    The itemURI dictionary contains the `path`, `tag`, `displayName` and `groupName` property. This property is required only if changes are made to the `itemURI` passed into the build function.
+    The itemURI dictionary contains the `path`, `tag`, `displayName` and `groupName` property. This should be the same itemURI passed to the build function as argument.
 
 * #### spatialReference 
     This property is used to define the spatial reference of the dataset. The SRS can be returned in one of the following forms: 
