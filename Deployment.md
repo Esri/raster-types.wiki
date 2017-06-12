@@ -10,39 +10,39 @@ Distributing Python raster types to other ArcGIS desktop users requires that the
 
 As a user, you will need to copy the Python script and the associated processing template files (*.rft.xml) and place them into the “well-known home folder” in your ArcGIS Desktop install location. The custom raster type should reference the processing templates using relative paths, relative to the python script. The “well-known home folder” is located at:
 
-\Program Files (x86)\ArcGIS\Desktop10.5.1\Resources\Raster\Types
+`\Program Files (x86)\ArcGIS\Desktop10.5\Resources\Raster\Types`
 
 Python raster types distributed with ArcGIS installations are located in the System folder of the "well-known home folder". Do not install your custom functions into the System folder within the “well-known home folder” as it is reserved for system raster types. You will need to create a sibling folder. For example: 
 
-\Program Files (x86)\ArcGIS\Desktop10.5\Resources\Raster\Types\custom1
+`\Program Files (x86)\ArcGIS\Desktop10.5\Resources\Raster\Types\custom1`
 
-\Program Files (x86)\ArcGIS\Desktop10.5\Resources\Raster\Types\custom2
+`\Program Files (x86)\ArcGIS\Desktop10.5\Resources\Raster\Types\custom2`
 
 The python scripts, along with processing template files should be installed in the custom folders.  
 
 ### ArcGIS Pro
 
-Distributing Python raster types to other ArcGIS Pro users requires that they install any 3rd party Python libraries used by that particular raster type. Make sure you install the library associated with the proper python version. For ArcGIS Pro the Python version is 3.5.2. 
+Distributing Python raster types to other ArcGIS Pro users requires that they install any 3rd party Python libraries used by that particular raster type. Make sure you install the library associated with the proper python version. For ArcGIS Pro the Python version is 3.5.3. 
 
 As a user, you will need to copy the Python script and the associated processing template files (*.rft.xml) and place them into the “well-known home folder” in your ArcGIS Desktop install location. The custom raster type should reference the processing templates using relative paths, relative to the python script. The “well-known home folder” is located at:
 
-\Program Files\ArcGIS\Pro\Resources\Raster\Types
+`\Program Files\ArcGIS\Pro\Resources\Raster\Types`
 
 Python raster types distributed with ArcGIS installations are located in the System folder of the "well-known home folder". Do not install your custom raster types into the System folder within the “well-known home folder” as it is reserved for system raster types. You will need to create a sibling folder. For example: 
 
-\Program Files\ArcGIS\Pro\Resources\Raster\Types\custom1
+`\Program Files\ArcGIS\Pro\Resources\Raster\Types\custom1`
 
-\Program Files\ArcGIS\Pro\Resources\Raster\Types\custom2
+`\Program Files\ArcGIS\Pro\Resources\Raster\Types\custom2`
 
 The python scripts, along with processing template files should be installed in the custom folders. 
 
-### ArcGIS Server
+### ArcGIS Enterprise
 
-Deploying a Python raster type on ArcGIS Server requires similar setup to that of ArcGIS Desktop, with the only difference being the "well-known home folder", which is 
+Deploying a Python raster type on ArcGIS Enterprise requires similar setup to that of ArcGIS Desktop, with the only difference being the "well-known home folder", which is 
 
-\Program Files\ArcGIS\Server\Resources\Raster\Types\
+`\Program Files\ArcGIS\Server\Resources\Raster\Types\`
 
-When installing the libraries associated with a particular Python Raster function the Python version will be the same (2.7.13), however, you will need to ensure that you install the _64 bit_ version of the libraries. 
+When installing the libraries associated with a particular Python Raster type the Python version will be the same (2.7.13), however, you will need to ensure that you install the **_64 bit_** versions of the libraries.
   
 Deploying python raster types in the ArcGIS Server environment gives the advantage of performing raster type operations in a 64 bit environment.
 
