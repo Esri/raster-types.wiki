@@ -113,10 +113,50 @@ The properties of a builder item are described below:
 
     > `string`
 
-    This string could be the xml representation of the XForm or it could be a a json array containing the json  representaion of  RPC/Projective/Identity/Polynomial Xform. 
+    This is a JSON array containing the Geodata transformation objects.
 
-    For example, a RPC XForm could be represented by the following string - 
-`"{'GeodataTransforms': [{'geodataTransform' : 'RPC','geodataTransformArguments' : {'coeff' : [comma seprated coefficients]}}]}"`
+    ```javascript
+    'GeodataTransforms': [
+      {
+       "geodataTransform" : "<geodataTransformName1>",
+       "geodataTransformArguments" : {<geodataTransformArguments1>}
+      },
+      {
+       "geodataTransform" : "<geodataTransformName2>",
+       "geodataTransformArguments" : {<geodataTransformArguments2>}
+      }
+     ]
+     ```
 
-   The JSON representations of the supported XForms are documented [here](http://resources.arcgis.com/en/help/rest/apiref/isgeodatatransforms.html).
-  
+    The JSON representations of the supported Geodata Transformation objects are documented [here](http://resources.arcgis.com/en/help/rest/apiref/isgeodatatransforms.html).
+
+    #### Rational Polynomial Coefficients
+
+    In addition to the Geodata Transformation objects listed above, RPC transformation object can be specified using the following JSON:
+ 
+    ```javascript
+    { 
+      "geodataTransform" : 'RPC',
+      "geodataTransformArguments" : {'coeff' : [comma separated coefficients]}
+    }
+    ```
+
+    The Rational Polynomial Coefficients are packed in an array of 90 double values in the following order:
+
+    ```javascript
+    0     - LINE_OFF
+    1     - SAMPLE_OFF
+    2     - LAT_OFF
+    3     - LONG_OFF
+    4     - HEIGHT_OFF
+    5     - LINE_SCALE
+    6     - SAMP_SCALE
+    7     - LAT_SCALE
+    8     - LONG_SCALE
+    9     - HEIGHT_SCALE
+    10-29 - LINE_NUM_COEFF_1, ..., LINE_NUM_COEFF_20
+    30-49 - LINE_DEN_COEFF_1, ..., LINE_DEN_COEFF_20
+    50-69 - SAMP_NUM_COEFF_1, ..., SAMP_NUM_COEFF_20
+    70-89 - SAMP_DEN_COEFF_1, ..., SAMP_DEN_COEFF_20
+    ```
+
