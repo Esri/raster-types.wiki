@@ -38,6 +38,10 @@ The python scripts, along with processing template files should be installed in 
 
 ### ArcGIS Enterprise
 
+Python raster types are not supported when running Enterprise 11.X due to some known issues.
+
+For older versions of enterprise:
+
 Deploying a Python raster type on ArcGIS Enterprise requires similar setup to that of ArcGIS Desktop, with the only difference being the "well-known home folder", which is 
 
 `\Program Files\ArcGIS\Server\Resources\Raster\Types\`
