@@ -22,7 +22,7 @@ The python scripts, along with processing template files should be installed in 
 
 ### ArcGIS Pro
 
-Distributing Python raster types to other ArcGIS Pro users requires that they install any 3rd party Python libraries used by that particular raster type. Make sure you install the library associated with the proper python version. For ArcGIS Pro the Python version is 3.5.3. 
+Distributing Python raster types to other ArcGIS Pro users requires that they install any 3rd party Python libraries used by that particular raster type. Make sure you install the library associated with the proper python version. For ArcGIS Pro the Python version is 3.x. 
 
 As a user, you will need to copy the Python script and the associated processing template files (*.rft.xml) and place them into the “well-known home folder” in your ArcGIS Desktop install location. The custom raster type should reference the processing templates using relative paths, relative to the python script. The “well-known home folder” is located at:
 
@@ -38,15 +38,14 @@ The python scripts, along with processing template files should be installed in 
 
 ### ArcGIS Enterprise
 
-Python raster types are not supported when running Enterprise 11.X due to some known issues.
+**Python raster types are disabled when running Enterprise version 11.X.**
 
-For older versions of enterprise:
+(Note for supporting older versions of enterprise:
 
 Deploying a Python raster type on ArcGIS Enterprise requires similar setup to that of ArcGIS Desktop, with the only difference being the "well-known home folder", which is 
 
 `\Program Files\ArcGIS\Server\Resources\Raster\Types\`
 
 When installing the libraries associated with a particular Python Raster type the Python version will be the same (2.7.13), however, you will need to ensure that you install the **_64 bit_** versions of the libraries.
-  
-Deploying python raster types in the ArcGIS Server environment gives the advantage of performing raster type operations in a 64 bit environment.
+If you wish to use the 11X runtime on 10X enterprise copy the python raster type scripts + rfts to the following folder: `\Program Files\ArcGIS\Server\framework\runtime\ArcGIS\Resources\Raster\Types\`)
 
