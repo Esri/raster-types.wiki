@@ -56,6 +56,22 @@ The properties of a builder item are described below:
     - `rasterFunction` (string) - path to raster function template persisted in xml form 
     - `rasterFunctionArguments` (dictionary) - this dictionary contains the names and values of unresolved dataset variables.
 
+    When adding a large number of rasters to a mosaic, the python raster type framework supports a 'quick open' mechanism where if the developer provides all the required raster info for the input rasters, the input rasters will not be opened. This speeds up the Add Rasters process.
+
+   The `rasterInfo` can be specified as part of the raster dictionary if its a single dataset. If its a FRD, the raster info can be specified in the `rasterFunctionArguments` dictionary. If the variable name for a dataset is "Raster", its raster info should be provided under the key name "Raster_rasterInfo".
+   The required properties of the raster info dictionary are as follows:
+   - `nBands` (int)
+   - `pixelType` (int) (documented here - https://pro.arcgis.com/en/pro-app/2.8/help/data/imagery/files-tables-and-web-raster-types.htm)
+   - `spatialReference` - epsg code (int)/ prj string (please see below for more details)
+   - `nRows` (int)
+   - `nCols` (int)
+   - `xMin` (double)
+   - `yMin` (double)
+   - `xMax` (double)
+   - `yMax`(double)
+
+The `geodataXform` is an optional property of the `rasterInfo`. Please see documentation below to see how to specify the Xform.
+
 ***
 
 ### Optional properties of a builder item
