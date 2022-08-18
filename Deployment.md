@@ -36,6 +36,13 @@ Python raster types distributed with ArcGIS installations are located in the Sys
 
 The python scripts, along with processing template files should be installed in the custom folders. 
 
+For Pro, the following file also needs to be edited to add an entry for the custom python raster type - `Program Files\ArcGIS\Pro\bin\RasterProductID.dat`
+
+For example, 
+`<e name="PlanetScope" filter="*metadata.xml" search="planetscope"/>`
+
+In the above example, `name` represents the name of the PRT, `filter` represents the metadata file name structure and `search` represents the search string in the metadata file which will help us establish that the given file is a raster product container in the Catalog pane.
+
 ### ArcGIS Enterprise
 
 **Python raster types are disabled when running Enterprise version 11.X.**
