@@ -144,7 +144,7 @@ The `geodataXform` is an optional property of the `rasterInfo`. Please see docum
      ]
      ```
 
-    The JSON representations of the supported Geodata Transformation objects are documented [here](http://resources.arcgis.com/en/help/rest/apiref/isgeodatatransforms.html).
+    The JSON representations of the supported Geodata Transformation objects are documented [here](https://developers.arcgis.com/rest/services-reference/enterprise/geodata-transformation-objects.htm).
 
     #### Rational Polynomial Coefficients
 
